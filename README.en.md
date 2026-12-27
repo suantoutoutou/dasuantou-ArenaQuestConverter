@@ -2,6 +2,8 @@
 
 **v1.0.0 by suantoutoutou · Server only · Fika optional**
 
+**[Download v1.0.0 for players](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0.zip)** · [Release notes](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/SHA256.txt)
+
 Complete 11 Arena-related Ref quests in regular PMC raids. The mod keeps quest IDs, prerequisites, handovers, rewards and existing counter IDs. It does not unlock Ref, grant instant completion or import previous raid results. English and Simplified Chinese objectives are updated. Original story text can still mention Arena. Other languages retain the original wording.
 
 ## Install and check
@@ -32,4 +34,4 @@ Stop the server and move the mod directory out to uninstall. Restart the server 
 
 Original work under [Suantou.ArenaQuestConverter License 1.0](LICENSE.md). Keep credit, notices and the full license. No paid access or paid bundles. Publish the complete corresponding source of public modifications at the same time under the same license, free of charge, with registration-free links in the listing and package. The Chinese text controls.
 
-[Planned source link for v1.0.0](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0)
+[Source for v1.0.0](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0) · [Source ZIP](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip)

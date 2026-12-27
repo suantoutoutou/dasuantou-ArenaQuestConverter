@@ -1,5 +1,9 @@
 # 构建与打包 · Build and package
 
+复现 v1.0.0 请使用 [v1.0.0 源码包](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip) 或检出 `v1.0.0` 标签。主分支已更新下载链接和测试记录，重新打包时随包文档会影响 ZIP 校验值。
+
+To reproduce the published archives, use the [v1.0.0 source ZIP](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip) or check out the `v1.0.0` tag. Updated documentation on `main` changes the ZIP checksums.
+
 在独立的工作目录解压源码。需要 Windows x64、.NET SDK 10（验证版本 10.0.405）、Python 3.10+（打包脚本）及自己安装的 SPT 5.0.0。以下路径为示例，指向你的 SPT_Runtime。无需 Fika 或在线 NuGet 源。
 
 From the source root, use your own SPT 5.0.0 runtime. No Fika or external NuGet feed is needed. The tests read the local database without writing to it.

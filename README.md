@@ -2,6 +2,8 @@
 
 **v1.0.0 | SPT 5.0.0 | 服务端 Mod | Server only**
 
+**[下载玩家包 v1.0.0](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0.zip)** · [发布说明](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.0) · [SHA-256 校验值](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/SHA256.txt)
+
 [English](README.en.md) · [测试清单](TESTING.md) · [编译和打包](BUILD.md) · [许可](LICENSE.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
 在普通 PMC 战局完成 Ref 的 11 个竞技场相关任务。保留原任务 ID、前置条件、交付条件和奖励。需要自己完成任务，不会自动解锁 Ref、直接发奖励或补算历史战局。中英文任务描述开头会出现适配提示，原剧情仍会提到竞技场，以更新后的目标为准。
@@ -44,4 +46,4 @@
 
 作者 suantoutoutou（蒜头）。原创部分采用 [Suantou.ArenaQuestConverter License 1.0](LICENSE.md)，中文为准。保留署名、完整许可及第三方声明。禁止收费获取、付费整合、付费更新或解锁。公开修改版须同步以同一许可免费公开完整对应源码，在发布页和包内保留无需注册或审核的链接。自用及相识朋友间私下免费分享修改版无需公开源码。
 
-[项目地址（计划）](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter) · [v1.0.0 对应源码（发布后生效）](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0)
+[项目地址](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter) · [v1.0.0 对应源码](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0) · [源码包](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip)

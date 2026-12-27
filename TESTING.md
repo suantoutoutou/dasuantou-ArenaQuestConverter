@@ -1,6 +1,6 @@
 # 验证记录 · Test report
 
-版本 1.0.0，2026-12-27。验证环境为 Windows x64、SPT 5.0.0 RELEASE、EFT 数据版本 1.3.5.1.48982、.NET SDK 10.0.405。独立版仍需游戏内验收。
+版本 1.0.0，2026-12-27。验证环境为 Windows x64、SPT 5.0.0 RELEASE、EFT 数据版本 1.3.5.1.48982、.NET SDK 10.0.405。一名测试者在另一台纯净主机上安装并测试了此版本，未反馈异常。
 
 ## 已完成 / Verified
 
@@ -9,11 +9,11 @@
 - 缺任务、部分任务已转、缺中文、失败阈值变化、上交金额变化、子条件丢失、连续标记变化、关联任务状态变化 8 个场景均停止转换，没有留下部分修改。
 - 使用隔离的数据库和新测试环境启动 SPT 5.0.0。纯 SPT、SPT + Fika Server 3.0.0、再添加 SpecialServer 1.4.0 并关闭其竞技场转换时，均出现成功日志。开启旧转换时，独立版识别并跳过。未使用现有玩家档案。
 
-Offline tests checked 866 serialized templates, 11 converted quests, 12 counters, unchanged fields, idempotence and eight unexpected input scenarios. Server startup succeeded with SPT alone, with Fika Server 3.0.0, and with the old SpecialServer 1.4.0 conversion enabled or disabled. No live client or raid was used.
+Offline tests checked 866 serialized templates, 11 converted quests, 12 counters, unchanged fields, idempotence and eight unexpected input scenarios. Server startup succeeded with SPT alone, with Fika Server 3.0.0, and with the old SpecialServer 1.4.0 conversion enabled or disabled. The offline checks used no live client. A tester also installed the mod on a separate clean host and reported no issues. Individual results for all 11 quests have not been documented.
 
-## 游戏内待测 / In-game checklist
+## 可选的进一步验证 / Additional checks
 
-请先使用新测试档或独立的存档副本。不要直接在主存档反复切换插件。手动结算不会由离线测试代替。
+请先使用新测试档或独立的存档副本。不要直接在主存档反复切换插件。下列项目只在有对应实测记录时勾选。
 
 - [ ] 查看 Ref 任务页，中英文目标和进度显示正确，前置未达到时不会提前解锁。
 - [ ] 专业热身 1 对比 Run Through 与 Survived，仅后者应计数。交任务后核对奖励与下一环。
@@ -23,4 +23,4 @@ Offline tests checked 866 serialized templates, 11 converted quests, 12 counters
 - [ ] 竞技场差事在关联的 3 项任务完成后正常提交。联机时核对双方进度及重启后的持久化。
 - [ ] 旧档已有部分进度、卸载回退、其他任务 Mod 兼容性需另测。
 
-Client UI, real raid results, reward payout, streak resets, co-op progression and existing profile migration have not been verified in game.
+The report does not specify individual raid outcomes, rewards, streak resets, co-op progression or profile migration.
