@@ -1,15 +1,17 @@
-# Arena Quest Converter for SPT 5.0.0
+# Arena Quest Converter for SPT 5.0.x
 
-**v1.0.0 by suantoutoutou · Server only · Fika optional**
+**1.0.1** supports SPT 5.0.0 and 5.0.1. This patch changes the version check only. Stop the server and replace the old DLL. Gameplay and defaults are unchanged.
 
-**[Download v1.0.0 for players](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0.zip)** · [Release notes](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/SHA256.txt)
+**v1.0.1 by suantoutoutou · Server only · Fika optional**
+
+**[Download v1.0.1 for players](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/dasuantou-ArenaQuestConverter-1.0.1.zip)** · [Release notes](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.1) · [SHA-256 checksums](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/SHA256.txt)
 
 Complete 11 Arena-related Ref quests in regular PMC raids. The mod keeps quest IDs, prerequisites, handovers, rewards and existing counter IDs. It does not unlock Ref, grant instant completion or import previous raid results. English and Simplified Chinese objectives are updated. Original story text can still mention Arena. Other languages retain the original wording.
 
 ## Install and check
 
 1. Stop the game and server. Back up `SPT_Runtime/user/profiles` outside the installation. Use a test profile first, especially for active quests.
-2. Extract `dasuantou-ArenaQuestConverter-1.0.0.zip` at your SPT root. Verify `SPT_Runtime/user/mods/Suantou.ArenaQuestConverter/Suantou.ArenaQuestConverter.dll`. Only the SPT server needs the mod. No BepInEx files, headless client changes, web services or separate configuration.
+2. Extract `dasuantou-ArenaQuestConverter-1.0.1.zip` at your SPT root. Verify `SPT_Runtime/user/mods/Suantou.ArenaQuestConverter/Suantou.ArenaQuestConverter.dll`. Only the SPT server needs the mod. No BepInEx files, headless client changes, web services or separate configuration.
 3. Start the server before the game. Look for `[Suantou.ArenaQuestConverter] Converted 11 quests, 12 objectives (ch/en).`
 
 If SpecialServer 1.4.0 already handles Arena tasks, either keep it alone or back up its config and set only `QuestSettings.ConvertArenaTasks` to `false` before using this mod. An already converted set is skipped. An unexpected quest layout stops the conversion before edits. Avoid other mods rewriting the same objectives.
@@ -34,4 +36,4 @@ Stop the server and move the mod directory out to uninstall. Restart the server 
 
 Original work under [Suantou.ArenaQuestConverter License 1.0](LICENSE.md). Keep credit, notices and the full license. No paid access or paid bundles. Publish the complete corresponding source of public modifications at the same time under the same license, free of charge, with registration-free links in the listing and package. The Chinese text controls.
 
-[Source for v1.0.0](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0) · [Source ZIP](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip)
+[Source for v1.0.1](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.1) · [Source ZIP](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/dasuantou-ArenaQuestConverter-1.0.1-Source.zip)

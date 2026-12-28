@@ -12,8 +12,8 @@ public record Metadata : IModMetadata
     public string Name { get; init; } = "Suantou.ArenaQuestConverter";
     public string Author { get; init; } = "suantoutoutou";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
-    public SemanticVersioning.Range SptVersion { get; init; } = new("5.0.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.0.1");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -39,7 +39,7 @@ public sealed class ArenaLoad(ISptLogger<ArenaLoad> log, TemplateTable templates
         }
         catch (Exception ex)
         {
-            log.Warning(prefix + "Conversion skipped. Check SPT 5.0.0 and conflicting mods. " + ex.Message);
+            log.Warning(prefix + "Conversion skipped. Check SPT 5.0.x and conflicting mods. " + ex.Message);
         }
         return Task.CompletedTask;
     }

@@ -1,8 +1,10 @@
 # 蒜头竞技场任务转换器 · Arena Quest Converter
 
-**v1.0.0 | SPT 5.0.0 | 服务端 Mod | Server only**
+**1.0.1** 支持 SPT 5.0.0 和 5.0.1。只调整版本兼容范围，玩法和默认设置不变。请关闭服务端后替换旧 DLL。
 
-**[下载玩家包 v1.0.0](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0.zip)** · [发布说明](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.0) · [SHA-256 校验值](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/SHA256.txt)
+**v1.0.1 | SPT 5.0.x | 服务端 Mod | Server only**
+
+**[下载玩家包 v1.0.1](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/dasuantou-ArenaQuestConverter-1.0.1.zip)** · [发布说明](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/tag/v1.0.1) · [SHA-256 校验值](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/SHA256.txt)
 
 [English](README.en.md) · [测试清单](TESTING.md) · [编译和打包](BUILD.md) · [许可](LICENSE.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -11,11 +13,11 @@
 ## 安装
 
 1. 关闭游戏和服务端。将服务端的 `SPT_Runtime/user/profiles` 目录备份到游戏目录以外。建议先用测试档，特别是已经接取这些任务的玩家。
-2. 使用玩家包 `dasuantou-ArenaQuestConverter-1.0.0.zip`。将包里的 `SPT_Runtime` 文件夹合并到与游戏中同名文件夹对应的位置。独立服务器也可以将最内层的 `Suantou.ArenaQuestConverter` 文件夹放进 `SPT_Runtime/user/mods`。
+2. 使用玩家包 `dasuantou-ArenaQuestConverter-1.0.1.zip`。将包里的 `SPT_Runtime` 文件夹合并到与游戏中同名文件夹对应的位置。独立服务器也可以将最内层的 `Suantou.ArenaQuestConverter` 文件夹放进 `SPT_Runtime/user/mods`。
 3. 确认路径为 `SPT_Runtime/user/mods/Suantou.ArenaQuestConverter/Suantou.ArenaQuestConverter.dll`。不要装进 BepInEx。只装在实际运行 SPT 服务端的机器上，联机队员和无头客户端无需安装。
 4. 先启动服务端，看到 `[Suantou.ArenaQuestConverter] Converted 11 quests, 12 objectives (ch/en).` 后再启动游戏。12 条计数记录中包括第 4 部分的失败提示和实际失败判定。
 
-无需 Fika，无需客户端插件，无需配置。适用 SPT 5.0.0（测试数据库对应 EFT 1.3.5.1.48982）。仅供独立 SPT 安装使用。
+无需 Fika，无需客户端插件，无需配置。适用 SPT 5.0.x（测试数据库对应 EFT 1.3.5.1.48982）。仅供独立 SPT 安装使用。
 
 ## 目标对照
 
@@ -46,4 +48,4 @@
 
 作者 suantoutoutou（蒜头）。原创部分采用 [Suantou.ArenaQuestConverter License 1.0](LICENSE.md)，中文为准。保留署名、完整许可及第三方声明。禁止收费获取、付费整合、付费更新或解锁。公开修改版须同步以同一许可免费公开完整对应源码，在发布页和包内保留无需注册或审核的链接。自用及相识朋友间私下免费分享修改版无需公开源码。
 
-[项目地址](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter) · [v1.0.0 对应源码](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.0) · [源码包](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.0/dasuantou-ArenaQuestConverter-1.0.0-Source.zip)
+[项目地址](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter) · [v1.0.1 对应源码](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/tree/v1.0.1) · [源码包](https://github.com/suantoutoutou/dasuantou-ArenaQuestConverter/releases/download/v1.0.1/dasuantou-ArenaQuestConverter-1.0.1-Source.zip)

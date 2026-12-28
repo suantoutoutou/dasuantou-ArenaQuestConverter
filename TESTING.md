@@ -1,3 +1,9 @@
+# 1.0.1 · SPT 5.0.x
+
+版本范围改为 `~5.0.0`，覆盖 5.0.0 和 5.0.1。自动测试同时检查不接受 4.1.7 和 5.1.0。下方保留 1.0.0 的测试记录供参考。
+
+The compatibility tests accept SPT 5.0.0 and 5.0.1 and reject 4.1.7 and 5.1.0. The original 1.0.0 test notes follow.
+
 # 验证记录 · Test report
 
 版本 1.0.0，2026-12-27。验证环境为 Windows x64、SPT 5.0.0 RELEASE、EFT 数据版本 1.3.5.1.48982、.NET SDK 10.0.405。一名测试者在另一台纯净主机上安装并测试了此版本，未反馈异常。
